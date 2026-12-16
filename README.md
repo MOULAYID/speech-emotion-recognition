@@ -1,6 +1,12 @@
 # MIVO — Voice-Driven Movie Discovery Prototype
 
-MIVO is a 2019 Bachelor's capstone prototype exploring speech recognition and vocal emotion as a way to make movie discovery more natural. This repository's web app pairs a browser recording interface with a Flask API and a small movie catalog.
+MIVO is a 2019 Bachelor’s capstone web prototype for exploring voice-driven movie discovery. The published demo pairs browser recording with a Flask API and a small movie catalog.
+
+## What to review
+
+- [Browser demo](theme/index.html) and [Flask API](server/server.py) show the end-to-end request flow.
+- [Recognition adapter](server/recognizer.py) and [application tests](server/test_app.py) show what the published web demo implements.
+- This release includes a fallback recognition flow. Its example recommendations do not establish emotion-classification accuracy.
 
 The original thesis describes a broader system, including an Arabic speech corpus and recognition model, a PHP social platform, and a Java desktop client. Those components are not part of this web release. The thesis and Java desktop files may exist in the local working folder, but are excluded from Git.
 
