@@ -1,0 +1,427 @@
+// vars
+$titles-font: 'Montserrat', sans-serif
+$main-font: 'Open Sans', sans-serif
+$nav-font: 'Montserrat', sans-serif
+$bg-color: #080f25
+$bg-color-sec: #181b25
+$nav-bg-color: #2b2b31
+// style
+*, p
+    font-family: $main-font
+    color: #ffffff
+
+h1, h2, h3, h4, h5, h6
+    font-family: $titles-font
+    color: #ffffff
+    letter-spacing: 1px
+
+body
+    background-color: $bg-color
+
+    nav
+        position: absolute
+        right: 0
+        left: 0
+        z-index: 10
+        padding: 5px
+
+        .logo
+            position: absolute
+            padding: .4em
+            font-family: $nav-font
+            font-size: 1.9em
+            font-weight: bold
+            letter-spacing: 1px
+            text-transform: uppercase
+            color: #fff
+            left: 1em
+
+            special
+                    color: #1f3a93
+                    font-weight: bolder
+                    font-family: $nav-font
+        .search
+            border-radius: 30px
+            margin: 0.5em
+            padding: 5px
+            position: relative
+            right: 31%
+            transform: translate(50%, 0)
+            input.search-input
+                width: 0
+                background: no-repeat
+                border: 0
+                border-bottom: 2px solid #fff
+                text-align: center
+                outline: none
+                line-height: 29px
+                color: #fff
+                transition: all .3s ease    
+                font-style: italic
+                &.active
+                    width: 200px
+            .icon
+                height: 3em
+                width: 3em
+                margin: 0 2px
+                position: relative
+                top: 50%
+                padding: 11px
+                transform: translate(0,-50%)
+                border: 2px solid #ffffff   
+                border-radius: 50%
+                background-color: #ffffff
+                transition: all .3s ease
+                &:hover
+                        background: transparent
+                &.mic-icon
+                    content: url("../img/icons/microphone.svg")
+                    &:hover
+                        content: url("../img/icons/microphone-white.svg")
+                &.search-icon
+                    content: url("../img/icons/search.svg")
+                    &:hover
+                        content: url("../img/icons/search-white.svg")
+        .nav-link
+            padding: 1em
+            font-family: $nav-font
+            font-size: 1.3em
+            font-weight: bold
+            letter-spacing: 1px
+            text-transform: uppercase
+            color: #fff
+
+    #intro-sec
+        background-image: url(../img/bgs/default.jpg)
+        background-repeat: repeat-x
+        background-attachment: fixed
+        background-position: top
+        background-size: cover
+        position: relative
+        height: 90vh
+        animation: animated-bg linear 60s infinite
+        .bg-color
+            height: 100%
+            width: 100%
+            background-image: linear-gradient(to top, rgba(48, 207, 208, 0.46) 0%, #330867 100%)
+        h1
+            position: fixed
+            color: #ffffff
+            left: 50%
+            top: 35%
+            font-size: 5em
+            transform: translate(-50%)
+            font-family: $nav-font
+            padding: 16px
+            text-transform: uppercase  
+        .card
+            width: auto
+            position: absolute
+            bottom: -4em
+            left: 50%
+            transform: translate(-50%)
+            background-color: $bg-color
+            color: #fff
+            box-shadow: 0 9px 58px -3px black
+            border-radius: 1rem
+            overflow: hidden
+            z-index: 20
+            .card-img-top
+                border-radius: 0
+            .card-body
+                position: relative
+                top: 50%
+                transform: translateY(-50%)
+
+                .btn
+                    background-image: linear-gradient(to right, #1f3a93 0%, #2575fc 100%)
+                    color: #fff
+                    box-shadow: 0px 0px 33px #154eaf
+                    border: 0 !important
+                    border-radius: .5rem
+                    transition: all .3 ease
+                    &:hover
+                        box-shadow: 0px 0px 13px #154eaf
+
+    #treanding-sec
+        position: relative
+        background-color: $bg-color-sec
+        &::before
+            content: ''
+            position: absolute
+            top: 0
+            left: 0
+            right: 0
+            height: 1px
+            display: block
+            background-image: -moz-linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            background-image: -webkit-linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            background-image: -ms-linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            background-image: linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            -webkit-box-shadow: 0 0 26px 0 rgba(32, 61, 153, 1)
+            box-shadow: 0 0 26px 0 rgba(32, 61, 153, 1)
+        .menu
+            padding-top: 7rem
+            background-color: hsla(226, 64%, 24%, 1)
+            background-image: linear-gradient(to top, rgba(48, 164, 208, 0.46) 0%, #162864 100%)
+            box-shadow: 0 5px 25px 0 rgba(0,0,0,0.3)
+            h2
+                color: #fff
+                font-size: 3.3em
+                letter-spacing: 1px
+                margin-bottom: .7em
+                margin-left: 16px
+            .nav
+                border-bottom: 0 !important
+                .content__tabs 
+                    display: flex
+                    flex-direction: row
+                    justify-content: flex-start
+                    align-items: center
+                    overflow: hidden
+                .nav-link
+                    display: block
+                    line-height: 50px
+                    color: #182e69
+                    position: relative
+                    text-transform: uppercase
+                    font-weight: bold
+                    letter-spacing: 0.2px
+                    border-radius: 0 !important
+                    border: 0
+                    border-bottom: 2px solid transparent
+
+                    &.active
+                        color: #ffffff
+                        background: transparent
+                        border-bottom-color: #ffffff
+        .movies
+            padding: 50px 0
+            .item
+                position: relative
+                padding: 21px
+                margin: 25px 0
+                background: hsla(226, 21%, 16%, 1)
+                border-radius: .7rem
+                img.thumbnail
+                    height: 197px
+                    width: 350px
+                    border-radius: .5rem
+                .poster-description
+                    position: relative
+                    top: 50%
+                    transform: translate(0,-50%)
+                    h3 
+                        position: relative
+                        margin-bottom: .5em
+                        &::before
+                            position: absolute
+                            bottom: -7px
+                            left: 0
+                            content: ""
+                            height: 3px
+                            width: 100%
+                            background-image: linear-gradient(90deg, #1f3a93 0%, #ffffff00 100%)
+                            border-radius: 10px
+
+    #hot-sec
+        position: relative
+        background-image: url("../img/bgs/section.jpg")
+        background-color: #252429
+        background-repeat: no-repeat
+        background-position: top center
+        padding: 3em 0
+        &::before
+            content: ''
+            position: absolute
+            top: 0
+            left: 0
+            right: 0
+            height: 1px
+            display: block
+            background-image: -moz-linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            background-image: -webkit-linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            background-image: -ms-linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            background-image: linear-gradient(90deg, #1f3a93 0%, #2575fc 100%)
+            -webkit-box-shadow: 0 0 26px 0 rgba(32, 61, 153, 1)
+            box-shadow: 0 0 26px 0 rgba(32, 61, 153, 1)
+        h2
+            color: #fff
+            font-size: 3.3em
+            letter-spacing: 1px
+            margin-bottom: 1em
+            margin-left: 16px
+            position: relative
+            &::before
+                position: absolute
+                bottom: -10px
+                left: 0
+                content: ""
+                height: 3px
+                width: 100%
+                background-image: linear-gradient(90deg, #1f3a93 0%, #ffffff00 100%)
+                border-radius: 10px
+        .content
+            .poster
+                position: relative
+                .poster-link
+                    overflow: hidden
+                .poster-hover
+                    transition: all .5s ease
+                    position: absolute
+                    top: 0
+                    bottom: 63px
+                    right: -1px
+                    left: 0
+                    z-index: 10
+                    opacity: 0
+                    background-image: -moz-linear-gradient(90deg, #002290 0%, #0c66fd 100%)
+                    background-image: -webkit-linear-gradient(90deg, #002290 0%, #0c66fd 100%)
+                    background-image: -ms-linear-gradient(90deg, #002290 0%, #0c66fd 100%)
+                    background-image: linear-gradient(90deg, #002290 0%, #0c66fd 100%)
+                    box-shadow: none
+                    .icon
+                        border: 2px solid #ffffff
+                        border-radius: 50%
+                        padding: 7px    
+                        position: absolute
+                        height: 3em
+                        width: 3em
+                        margin: 0 5px
+                        left: 50%
+                        transform: translate(-50%,0)
+                        transition: all .3s ease
+                        opacity: 0
+                        &.mic-icon
+                            content: url("../img/icons/microphone-white.svg")
+                            top: -5%
+                        &.plus-icon
+                            content: url("../img/icons/plus-white.svg")
+                            bottom: -5%
+                        &:hover
+                            background-color: #ffffff
+                            &.mic-icon
+                                content: url("../img/icons/microphone.svg")
+                            &.plus-icon
+                                content: url("../img/icons/plus.svg")
+                                
+                &:hover
+                    .poster-hover
+                        opacity: 0.7
+                        box-shadow: 0 0 26px 0 rgba(32, 61, 153, 1)
+                        .icon
+                            opacity: 1
+                            &.mic-icon
+                                top: 35%
+                            &.plus-icon
+                                bottom: 35%                            
+                .poster-link
+                    img.poster
+                        width: 256px
+                        height: 380px
+                        box-shadow: 0 6px 49px rgba(0, 0, 0, 0.6705882353)
+                .poster-title
+                    font-size: 1.7em
+                    font-weight: bold
+                    color: #dcdcdc
+                    margin: 0
+                    overflow: hidden
+                    white-space: nowrap
+                    -o-text-overflow: ellipsis
+                    text-overflow: ellipsis
+                    word-wrap: break-word
+    .modal-dialog
+        background-color: #1a1a25
+        overflow: hidden
+        border-radius: .5rem
+        box-shadow: 0 9px 58px -3px black
+        hr
+            border-color: #2b2b3b
+        .modal-content
+            background-color: $bg-color
+            .modal-header
+                border-bottom: 0
+            .modal-body
+                border-bottom: 0
+                padding-bottom: 10px
+                padding-top: 10px
+            .modal-footer
+                border-top: 0
+    
+    .siri-model
+        text-align: center
+        .record
+            img
+                height: 6em
+                position: relative
+                border: 1px solid
+                border-radius: 50%
+                padding: 20px
+                &.active
+                    animation: 2s ease infinite mic
+    .system-suggestions
+        max-width: 900px
+        .item
+            padding: 15px
+            margin: 10px 0
+            background: hsla(231, 29%, 15%, 1)
+            border-radius: 1rem
+            .poster img
+                position: relative
+                top: 50%
+                left: 50%
+                transform: translate(-50%,-50%)
+                width: 100px
+                height: 150px
+                border-radius: .5rem
+            .context
+                position: relative
+                h3
+                    margin-bottom: 0
+                .info
+                    margin-bottom: 5px
+
+    .modal-backdrop
+        background-image: linear-gradient(to top, rgba(48, 207, 208, 0.46) 0%, #330867 100%)
+        &.show
+            opacity: .7
+
+@keyframes fade-in 
+    0% 
+        opacity: 0
+        transform: scale(0)
+    100%
+        opacity: 1
+        transform: scale(1)
+  
+@keyframes mic
+    0%
+        border: 1px solid
+        padding: 20px
+    5%
+        border: 10px solid
+        padding: 11px
+    25%
+        border: 7px solid
+        padding: 14px
+    50%
+        border: 20px solid
+        padding: 1px
+    60%
+        border: 5px solid
+        padding: 16px
+    75%
+        border: 15px solid
+        padding: 6px
+    80%
+        border: 17px solid
+        padding: 4px
+    100%
+        border: 1px solid
+        padding: 20px
+
+@keyframes animated-bg
+    from
+        background-position-x: 0
+    to
+        background-position-x: 100vw

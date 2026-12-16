@@ -1,0 +1,21 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local database and uploaded audio
+server/memo.db
+server/uploads/*.wav
+
+# Thesis and desktop project are not part of the public web release
+/*.pdf
+/desktop/
