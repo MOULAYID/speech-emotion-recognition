@@ -4,6 +4,20 @@ MIVO is a 2019 Bachelor's capstone prototype exploring speech recognition and vo
 
 The original thesis describes a broader system, including an Arabic speech corpus and recognition model, a PHP social platform, and a Java desktop client. Those components are not part of this web release. The thesis and Java desktop files may exist in the local working folder, but are excluded from Git.
 
+## Screenshots
+
+### Home page
+
+![MIVO home page featuring a movie pick](screenshots/home.jpg)
+
+### Trending movie catalog
+
+![MIVO trending section with movie cards](screenshots/catalog.jpg)
+
+### Voice recommendation dialog
+
+![MIVO voice recommendation recording dialog](screenshots/voice-demo.jpg)
+
 ## What the web demo does
 
 - Shows a catalog of 12 movies, a random featured title, and the three highest-rated titles.
