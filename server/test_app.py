@@ -52,6 +52,13 @@ class SpeechEmotionAppTests(unittest.TestCase):
         self.assertEqual(resp.status_code, 200)
         self.assertIn(b"MIVO", resp.data)
 
+        self.assertIn(b'<script src="js/jquery.js"></script>', resp.data)
+
+        with self.client.get("/js/jquery.js") as jquery_resp:
+            self.assertEqual(jquery_resp.status_code, 200)
+            self.assertTrue(jquery_resp.data.startswith(b"/*! jQuery v3.8.0 |"))
+            self.assertNotIn(b"sourceMappingURL=", jquery_resp.data)
+
         js_resp = self.client.get("/js/main.js")
         self.assertEqual(js_resp.status_code, 200)
         css_resp = self.client.get("/css/style.css")

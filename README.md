@@ -90,6 +90,10 @@ python -m unittest -v server.test_app
 
 The tests create their own temporary WAV file and upload directory. They do not require sample recordings in the repository.
 
+## Frontend dependency
+
+The demo serves [jQuery 3.8.0](https://releases.jquery.com/jquery/) locally from `theme/js/jquery.js`. It is the official full minified build and does not require a CDN connection in the browser. See [the MIT license](theme/js/jquery.LICENSE.txt).
+
 ## Web release contents
 
 The web release consists of `server/`, `theme/`, `movies.sql`, `requirements.txt`, this README, and `.gitignore`. The root `.gitignore` excludes the local Java desktop project, the thesis PDF, local databases, uploaded WAV recordings, Python caches, virtual environments, and local environment files. These exclusions keep the local files in place while omitting them from new Git commits.
